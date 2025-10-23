@@ -1,10 +1,6 @@
-[![Build Status](https://travis-ci.org/bamos/bamos.github.io.svg?branch=master)](https://travis-ci.org/bamos/bamos.github.io)
-
 # About
-This is the source code for my personal website.
-Unless stated otherwise, all content is MIT-licensed,
-and some of the CV portions are created with the code
-in the [bamos/cv](https://github.com/bamos/cv) repo.
+This is the source code for my personal website (forked from https://github.com/bamos/bamos.github.io)
+Unless stated otherwise, all content is MIT-licensed.
 
 # w3c compliance continuous integration
 Travis CI builds the static website with Jekyll and uses
