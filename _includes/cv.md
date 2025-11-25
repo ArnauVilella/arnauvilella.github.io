@@ -126,7 +126,7 @@ I am a PhD student at The Hong Kong University of Science and Technology, where 
 <a href='https://arxiv.org/abs/2410.23022' target='_blank'><img src="images/publications/zheng2024onlineintrinsicrewardsdecision.png" onerror="this.style.display='none'" class="publicationImg" /></a> 
 <em><a>Learning False Discovery Rate Control via Model-Based Neural Networks</a> </em> 
 [<a href='javascript:;'
-    onclick='$("#abs_vilella2025learningfalsediscoveryratecontrol").toggle()'>abs</a>] [<a href='https://github.com/facebookresearch/oni' target='_blank'>code</a>] <br>
+    onclick='$("#abs_vilella2025learningfalsediscoveryratecontrol").toggle()'>abs</a>] [<a href='https://github.com/ArnauVilella/learning-fdr-control' target='_blank'>code</a>] <br>
 <strong>Arnau&nbsp;Vilella</strong>, <a href='https://www.etit.tu-darmstadt.de/rds/rds/machkour.en.jsp' target='_blank'>Jasin&nbsp;Machkour</a>, <a href='https://www.etit.tu-darmstadt.de/rds/rds/muma.en.jsp' target='_blank'>Michael&nbsp;Muma</a> and <a href='https://www.danielppalomar.com/' target='_blank'>Daniel&nbsp;P. Palomar</a><br>
 Preprint 2025  <br>
 
