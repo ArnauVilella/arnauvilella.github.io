@@ -123,12 +123,11 @@ I am a PhD student at The Hong Kong University of Science and Technology, where 
 1.
 </td>
 <td>
-<a href='https://arxiv.org/abs/2410.23022' target='_blank'><img src="images/publications/zheng2024onlineintrinsicrewardsdecision.png" onerror="this.style.display='none'" class="publicationImg" /></a> 
-<em><a>Learning False Discovery Rate Control via Model-Based Neural Networks</a> </em> 
+<em><a href='https://arxiv.org/abs/2602.05798' target='_blank'>Learning False Discovery Rate Control via Model-Based Neural Networks</a> </em> 
 [<a href='javascript:;'
     onclick='$("#abs_vilella2025learningfalsediscoveryratecontrol").toggle()'>abs</a>] [<a href='https://github.com/ArnauVilella/learning-fdr-control' target='_blank'>code</a>] <br>
 <strong>Arnau&nbsp;Vilella</strong>, <a href='https://www.etit.tu-darmstadt.de/rds/rds/machkour.en.jsp' target='_blank'>Jasin&nbsp;Machkour</a>, <a href='https://www.etit.tu-darmstadt.de/rds/rds/muma.en.jsp' target='_blank'>Michael&nbsp;Muma</a> and <a href='https://www.danielppalomar.com/' target='_blank'>Daniel&nbsp;P. Palomar</a><br>
-Preprint 2025  <br>
+ICASSP 2026  <br>
 
 <div id="abs_vilella2025learningfalsediscoveryratecontrol" style="text-align: justify; display: none" markdown="1">
 In selecting important features from complex datasets, a key challenge is balancing the control of false positives with the power to make new discoveries. Current methods are often overly cautious, leading to fewer findings than desired. We introduce a machine learning-driven improvement to the T-Rex Selector, a current state of the art variable selector for high dimensional data, that closes this gap. Our technique uses a neural network, trained entirely on simulated data, to more accurately predict the proportion of false discoveries. This allows our procedure to operate much closer to the target error rate, significantly boosting its ability to identify true variables while maintaining reliable error control. Through extensive simulations, including a challenging synthetic genomics study, we demonstrate that our method outperforms existing approaches in detecting genuine features.
@@ -143,7 +142,6 @@ In selecting important features from complex datasets, a key challenge is balanc
 2.
 </td>
 <td>
-<a href='https://upcommons.upc.edu/bitstream/handle/2117/411123/TFG%20%282%29.pdf' target='_blank'><img src="images/publications/paulus2024advprompter.png" onerror="this.style.display='none'" class="publicationImg" /></a> 
 <em><a href='https://upcommons.upc.edu/bitstream/handle/2117/411123/TFG%20%282%29.pdf' target='_blank'>Generation of Stochastic Time Series via Deep Learning</a> </em> 
 [<a href='javascript:;'
     onclick='$("#abs_vilella2024generationstochastictimeseries").toggle()'>abs</a>] <br>
